@@ -1,2 +1,2 @@
-. [React](index/react)  
-. [ECMAScript6](index/es6)
+. [React](react/index)  
+. [ECMAScript6](ex6/index)
