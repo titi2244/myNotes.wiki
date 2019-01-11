@@ -12,3 +12,5 @@
 
 2. React 설치  
   npm install react  
+
+3. Visual Studio Code 설치
