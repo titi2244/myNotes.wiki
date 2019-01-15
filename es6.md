@@ -10,13 +10,15 @@
 - 선언과 동시에 초기화 되어야 합니다.  
 
 #### template literal  
-  - var name = "sunny";
-  - var message = "hi!!${name}."; // hi!!sunny.
-
+  ```javascript
+  var name = "sunny";
+  var message = "hi!!${name}."; // hi!!sunny.
+  ```
 #### default parameter  
-  - var volume = (l, w=3, h=4) => (l*w*h);
-  - volumn(2); //24
-
+  ```javascript
+  var volume = (l, w=3, h=4) => (l*w*h);
+  volumn(2); //24
+  ```
 #### spread operator  
 - apply 대신하여 전개 연산자를 사용 할 수 있습니다.  
   * function myFunction(x,y,z){}  
